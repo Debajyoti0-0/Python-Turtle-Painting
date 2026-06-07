@@ -1,4 +1,4 @@
-#### Python-Turtle-Painting-Doraemon-Pikachu
+#### Python Turtle Painting Doraemon & Pikachu
 
 
 Doraemon-Painting:
